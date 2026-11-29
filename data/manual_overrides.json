@@ -1,5 +1,20 @@
 {
-  "EARN":{"score":0,"value":"수동 입력","reason":"기업실적 평가를 입력하세요.","obs_date":"-"},
-  "AI":{"score":0,"value":"수동 입력","reason":"AI 투자 사이클 평가를 입력하세요.","obs_date":"-"},
-  "KOSPI":{"score":0,"value":"수동 입력","reason":"외국인 코스피 순매수 평가를 입력하세요.","obs_date":"-"}
+  "EARN": {
+    "value": "수동 입력",
+    "score": 0,
+    "reason": "기업실적 평가를 입력하세요.",
+    "obs_date": "-"
+  },
+  "AI": {
+    "value": "수동 입력",
+    "score": 0,
+    "reason": "AI 투자 사이클 평가를 입력하세요.",
+    "obs_date": "-"
+  },
+  "KOSPI": {
+    "value": "수동 입력",
+    "score": 0,
+    "reason": "외국인 코스피 순매수 평가를 입력하세요.",
+    "obs_date": "-"
+  }
 }
