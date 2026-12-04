@@ -682,7 +682,7 @@
     },
     {
       "date": "2026-12-04",
-      "total": -5,
+      "total": -2,
       "metrics": {
         "M1": {
           "name": "M1",
@@ -705,7 +705,7 @@
         "RES": {
           "name": "Reserve Balances",
           "value": "2,905,422.000",
-          "score": -1,
+          "score": 0,
           "trend": "하락",
           "reason": "직전 관측값 대비 변화",
           "obs_date": "2026-12-02",
@@ -713,12 +713,12 @@
         },
         "Y10": {
           "name": "미국 10년물 금리",
-          "value": "5.070",
+          "value": "5.080",
           "score": 0,
           "trend": "상승",
           "reason": "직전 관측값 대비 변화",
-          "obs_date": "2026-12-02",
-          "numeric": 5.07
+          "obs_date": "2026-12-03",
+          "numeric": 5.08
         },
         "DXY": {
           "name": "달러지수(DXY 대용)",
@@ -731,21 +731,21 @@
         },
         "TGA": {
           "name": "TGA",
-          "value": "944,665백만달러",
-          "score": 0,
-          "trend": "상승",
+          "value": "888,126백만달러",
+          "score": 2,
+          "trend": "하락",
           "reason": "TGA 감소를 유동성에 우호적으로 해석",
-          "obs_date": "2026-12-02",
-          "numeric": 944665.0
+          "obs_date": "2026-12-03",
+          "numeric": 888126.0
         },
         "BTC": {
           "name": "비트코인 사이클",
-          "value": "69,883,667원",
+          "value": "60,061,515원",
           "score": -2,
           "trend": "24시간 하락",
           "reason": "24시간 가격 변화 보조점수",
           "obs_date": "2026-12-04",
-          "numeric": 69883667.0
+          "numeric": 60061515.0
         },
         "SENT": {
           "name": "시장심리",
