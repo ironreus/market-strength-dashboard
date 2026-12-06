@@ -1,18 +1,9 @@
 {
-  "generated_at": "2026-12-05T23:31:22+00:00",
+  "generated_at": "2026-12-06T23:30:23+00:00",
   "record": {
-    "date": "2026-12-05",
-    "total": -4,
+    "date": "2026-12-06",
+    "total": 0,
     "metrics": {
-      "M1": {
-        "name": "M1",
-        "value": "20,166.900",
-        "score": 0,
-        "trend": "하락",
-        "reason": "직전 관측값 대비 변화",
-        "obs_date": "2026-10-01",
-        "numeric": 20166.9
-      },
       "M2": {
         "name": "M2",
         "value": "23,532.800",
@@ -60,21 +51,21 @@
       },
       "BTC": {
         "name": "비트코인 사이클",
-        "value": "56,051,884원",
-        "score": -2,
-        "trend": "24시간 하락",
+        "value": "60,952,226원",
+        "score": 2,
+        "trend": "24시간 상승",
         "reason": "24시간 가격 변화 보조점수",
-        "obs_date": "2026-12-05",
-        "numeric": 56051884.0
+        "obs_date": "2026-12-06",
+        "numeric": 60952226.0
       },
       "SENT": {
         "name": "시장심리",
-        "value": "9.0/100",
+        "value": "8.0/100",
         "score": -2,
         "trend": "공포",
         "reason": "Alternative.me 공포·탐욕지수",
-        "obs_date": "2026-12-05",
-        "numeric": 9.0
+        "obs_date": "2026-12-06",
+        "numeric": 8.0
       },
       "EARN": {
         "name": "기업실적",
@@ -100,6 +91,15 @@
         "reason": "외국인 코스피 순매수 평가를 입력하세요.",
         "obs_date": "-"
       },
+      "M1": {
+        "name": "M1",
+        "value": "20,166.900",
+        "score": 0,
+        "trend": "하락",
+        "reason": "직전 관측값 대비 변화",
+        "obs_date": "2026-10-01",
+        "numeric": 20166.9
+      },
       "RRP": {
         "name": "RRP",
         "value": "수집 실패",
@@ -110,6 +110,7 @@
       }
     },
     "errors": [
+      "M1:HTTP Error 404: Not Found",
       "RRP:RRP amount field not found"
     ]
   }
