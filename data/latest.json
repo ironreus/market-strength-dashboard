@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T23:50:08+00:00",
+  "generated_at": "2026-12-10T23:57:40+00:00",
   "record": {
-    "date": "2026-12-09",
-    "total": 1,
+    "date": "2026-12-10",
+    "total": -1,
     "metrics": {
       "M1": {
         "name": "M1",
@@ -24,21 +24,21 @@
       },
       "RES": {
         "name": "Reserve Balances",
-        "value": "2,905,422.000",
-        "score": 0,
-        "trend": "하락",
+        "value": "2,992,295.000",
+        "score": 1,
+        "trend": "상승",
         "reason": "직전 관측값 대비 변화",
-        "obs_date": "2026-12-02",
-        "numeric": 2905422.0
+        "obs_date": "2026-12-09",
+        "numeric": 2992295.0
       },
       "Y10": {
         "name": "미국 10년물 금리",
-        "value": "5.010",
-        "score": 0,
+        "value": "4.920",
+        "score": 1,
         "trend": "하락",
         "reason": "직전 관측값 대비 변화",
-        "obs_date": "2026-12-08",
-        "numeric": 5.01
+        "obs_date": "2026-12-09",
+        "numeric": 4.92
       },
       "DXY": {
         "name": "달러지수(DXY 대용)",
@@ -51,21 +51,21 @@
       },
       "TGA": {
         "name": "TGA",
-        "value": "860,601백만달러",
+        "value": "823,025백만달러",
         "score": 1,
         "trend": "하락",
         "reason": "TGA 감소를 유동성에 우호적으로 해석",
-        "obs_date": "2026-12-08",
-        "numeric": 860601.0
+        "obs_date": "2026-12-09",
+        "numeric": 823025.0
       },
       "BTC": {
         "name": "비트코인 사이클",
-        "value": "66,624,250원",
-        "score": 2,
-        "trend": "24시간 상승",
+        "value": "62,218,244원",
+        "score": -2,
+        "trend": "24시간 하락",
         "reason": "24시간 가격 변화 보조점수",
-        "obs_date": "2026-12-09",
-        "numeric": 66624250.0
+        "obs_date": "2026-12-10",
+        "numeric": 62218244.0
       },
       "SENT": {
         "name": "시장심리",
@@ -73,7 +73,7 @@
         "score": -2,
         "trend": "공포",
         "reason": "Alternative.me 공포·탐욕지수",
-        "obs_date": "2026-12-09",
+        "obs_date": "2026-12-10",
         "numeric": 5.0
       },
       "EARN": {
