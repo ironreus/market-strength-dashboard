@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T00:02:56+00:00",
+  "generated_at": "2026-12-13T23:58:34+00:00",
   "record": {
-    "date": "2026-12-12",
-    "total": 1,
+    "date": "2026-12-13",
+    "total": 0,
     "metrics": {
       "TGA": {
         "name": "TGA",
@@ -15,12 +15,12 @@
       },
       "BTC": {
         "name": "비트코인 사이클",
-        "value": "63,138,834원",
-        "score": 1,
+        "value": "63,128,777원",
+        "score": 0,
         "trend": "24시간 상승",
         "reason": "24시간 가격 변화 보조점수",
-        "obs_date": "2026-12-12",
-        "numeric": 63138834.0
+        "obs_date": "2026-12-13",
+        "numeric": 63128777.0
       },
       "SENT": {
         "name": "시장심리",
@@ -28,7 +28,7 @@
         "score": -2,
         "trend": "공포",
         "reason": "Alternative.me 공포·탐욕지수",
-        "obs_date": "2026-12-12",
+        "obs_date": "2026-12-13",
         "numeric": 7.0
       },
       "EARN": {
