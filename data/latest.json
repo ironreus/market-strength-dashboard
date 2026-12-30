@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-29T04:41:47+00:00",
+  "generated_at": "2026-12-30T03:20:32+00:00",
   "record": {
-    "date": "2026-12-29",
-    "total": 1,
+    "date": "2026-12-30",
+    "total": -3,
     "metrics": {
       "TGA": {
         "name": "TGA",
-        "value": "877,329백만달러",
-        "score": 0,
+        "value": "947,561백만달러",
+        "score": -2,
         "trend": "상승",
         "reason": "TGA 감소를 유동성에 우호적으로 해석",
-        "obs_date": "2026-12-24",
-        "numeric": 877329.0
+        "obs_date": "2026-12-28",
+        "numeric": 947561.0
       },
       "BTC": {
         "name": "비트코인 사이클",
-        "value": "65,459,745원",
-        "score": 1,
-        "trend": "24시간 상승",
+        "value": "64,541,082원",
+        "score": -1,
+        "trend": "24시간 하락",
         "reason": "24시간 가격 변화 보조점수",
-        "obs_date": "2026-12-29",
-        "numeric": 65459745.0
+        "obs_date": "2026-12-30",
+        "numeric": 64541082.0
       },
       "SENT": {
         "name": "시장심리",
-        "value": "12.0/100",
+        "value": "10.0/100",
         "score": -2,
         "trend": "공포",
         "reason": "Alternative.me 공포·탐욕지수",
-        "obs_date": "2026-12-29",
-        "numeric": 12.0
+        "obs_date": "2026-12-30",
+        "numeric": 10.0
       },
       "EARN": {
         "name": "기업실적",
