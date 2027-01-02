@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T03:35:58+00:00",
+  "generated_at": "2027-01-02T03:10:55+00:00",
   "record": {
-    "date": "2027-01-01",
-    "total": -3,
+    "date": "2027-01-02",
+    "total": -2,
     "metrics": {
       "TGA": {
         "name": "TGA",
         "value": "925,189백만달러",
-        "score": -1,
+        "score": 0,
         "trend": "상승",
         "reason": "TGA 감소를 유동성에 우호적으로 해석",
         "obs_date": "2026-12-30",
@@ -15,21 +15,21 @@
       },
       "BTC": {
         "name": "비트코인 사이클",
-        "value": "65,529,813원",
+        "value": "62,813,382원",
         "score": -2,
         "trend": "24시간 하락",
         "reason": "24시간 가격 변화 보조점수",
-        "obs_date": "2027-01-01",
-        "numeric": 65529813.0
+        "obs_date": "2027-01-02",
+        "numeric": 62813382.0
       },
       "SENT": {
         "name": "시장심리",
-        "value": "19.0/100",
+        "value": "12.0/100",
         "score": -2,
         "trend": "공포",
         "reason": "Alternative.me 공포·탐욕지수",
-        "obs_date": "2027-01-01",
-        "numeric": 19.0
+        "obs_date": "2027-01-02",
+        "numeric": 12.0
       },
       "EARN": {
         "name": "기업실적",
